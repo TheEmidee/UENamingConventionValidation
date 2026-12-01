@@ -1,0 +1,12 @@
+# Normalize text files: LF in the repo, native EOL on checkout
+* text=auto
+
+# Files that must keep a specific ending whatever the platform
+*.bat eol=crlf
+*.cmd eol=crlf
+*.sh  eol=lf
+
+# Binary files: never touch them
+*.uasset binary
+*.umap   binary
+*.png    binary
